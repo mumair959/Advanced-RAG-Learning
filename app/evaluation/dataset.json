@@ -1,0 +1,22 @@
+[
+  {
+    "query": "What is Redis?",
+    "relevant_docs": [
+      "Redis is an in-memory key-value database commonly used for caching and fast data access in production systems.",
+      "Redis is used for caching in production systems.",
+      "Redis provides fast data access using memory storage."
+    ]
+  },
+  {
+    "query": "What is FAISS?",
+    "relevant_docs": [
+      "FAISS is a library for efficient similarity search and clustering of dense vectors."
+    ]
+  },
+  {
+    "query": "What is FastAPI?",
+    "relevant_docs": [
+      "FastAPI is a modern web framework for building APIs with Python."
+    ]
+  }
+]
